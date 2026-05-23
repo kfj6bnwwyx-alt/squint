@@ -1,0 +1,6 @@
+*.pen.tmp
+*.pen.backup
+*.pen.lock
+.DS_Store
+Thumbs.db
+desktop.ini
